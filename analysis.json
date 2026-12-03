@@ -1,0 +1,179 @@
+{
+  "lost": 571,
+  "gained": 819,
+  "both_correct": 7083,
+  "both_wrong": 1527,
+  "mcnemar_p": 3.088487135885221e-11,
+  "bootstrap_repeats": 20000,
+  "bootstrap_seed": 0,
+  "bootstrap_ci": [
+    0.0175,
+    0.0321
+  ],
+  "by_class": {
+    "airplane": {
+      "lost": 53,
+      "gained": 78,
+      "n": 1000
+    },
+    "automobile": {
+      "lost": 23,
+      "gained": 66,
+      "n": 1000
+    },
+    "bird": {
+      "lost": 82,
+      "gained": 99,
+      "n": 1000
+    },
+    "cat": {
+      "lost": 101,
+      "gained": 113,
+      "n": 1000
+    },
+    "deer": {
+      "lost": 87,
+      "gained": 89,
+      "n": 1000
+    },
+    "dog": {
+      "lost": 69,
+      "gained": 110,
+      "n": 1000
+    },
+    "frog": {
+      "lost": 33,
+      "gained": 72,
+      "n": 1000
+    },
+    "horse": {
+      "lost": 51,
+      "gained": 91,
+      "n": 1000
+    },
+    "ship": {
+      "lost": 34,
+      "gained": 41,
+      "n": 1000
+    },
+    "truck": {
+      "lost": 38,
+      "gained": 60,
+      "n": 1000
+    }
+  },
+  "calibration": {
+    "baseline": {
+      "ece": 0.054396027001738595,
+      "bins": [
+        {
+          "lower": 0.2,
+          "n": 54,
+          "confidence": 0.2742770010674441,
+          "accuracy": 0.2777777777777778
+        },
+        {
+          "lower": 0.3,
+          "n": 299,
+          "confidence": 0.3593207265820392,
+          "accuracy": 0.3210702341137124
+        },
+        {
+          "lower": 0.4,
+          "n": 642,
+          "confidence": 0.45511046855063453,
+          "accuracy": 0.3940809968847352
+        },
+        {
+          "lower": 0.5,
+          "n": 856,
+          "confidence": 0.5496024281204304,
+          "accuracy": 0.5011682242990654
+        },
+        {
+          "lower": 0.6,
+          "n": 813,
+          "confidence": 0.6505708478913536,
+          "accuracy": 0.5596555965559655
+        },
+        {
+          "lower": 0.7,
+          "n": 997,
+          "confidence": 0.7508933774327323,
+          "accuracy": 0.6369107321965898
+        },
+        {
+          "lower": 0.8,
+          "n": 1251,
+          "confidence": 0.8539378186114591,
+          "accuracy": 0.7689848121502798
+        },
+        {
+          "lower": 0.9,
+          "n": 5088,
+          "confidence": 0.9761915730792772,
+          "accuracy": 0.9451650943396226
+        }
+      ]
+    },
+    "crop_flip": {
+      "ece": 0.019490023627877263,
+      "bins": [
+        {
+          "lower": 0.1,
+          "n": 5,
+          "confidence": 0.19515003859996796,
+          "accuracy": 0.0
+        },
+        {
+          "lower": 0.2,
+          "n": 133,
+          "confidence": 0.2709419943560335,
+          "accuracy": 0.24060150375939848
+        },
+        {
+          "lower": 0.3,
+          "n": 500,
+          "confidence": 0.3579729617238045,
+          "accuracy": 0.338
+        },
+        {
+          "lower": 0.4,
+          "n": 876,
+          "confidence": 0.451847893666459,
+          "accuracy": 0.4611872146118721
+        },
+        {
+          "lower": 0.5,
+          "n": 985,
+          "confidence": 0.5487479140915846,
+          "accuracy": 0.5928934010152285
+        },
+        {
+          "lower": 0.6,
+          "n": 971,
+          "confidence": 0.650428549268587,
+          "accuracy": 0.678681771369722
+        },
+        {
+          "lower": 0.7,
+          "n": 1041,
+          "confidence": 0.7508289535153267,
+          "accuracy": 0.7857829010566763
+        },
+        {
+          "lower": 0.8,
+          "n": 1304,
+          "confidence": 0.8530583350113564,
+          "accuracy": 0.88420245398773
+        },
+        {
+          "lower": 0.9,
+          "n": 4185,
+          "confidence": 0.969938996174287,
+          "accuracy": 0.9756272401433692
+        }
+      ]
+    }
+  }
+}
