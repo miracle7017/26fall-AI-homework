@@ -1,5 +1,0 @@
-torch==2.15.0
-torchvision==0.29.2
-numpy==2.3.5
-matplotlib==3.10.8
-PyMuPDF==1.26.6
