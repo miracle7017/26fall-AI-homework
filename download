@@ -1,0 +1,4 @@
+/data/
+/rerun/
+__pycache__/
+*.pt
